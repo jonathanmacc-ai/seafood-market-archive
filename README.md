@@ -1,0 +1,30 @@
+# 魚部開檔 · Seafood Market
+
+[**即刻試玩 · Play in your browser**](https://jonathanmacc-ai.github.io/seafood-market-demo/) · [最新試玩版原始碼](https://github.com/jonathanmacc-ai/seafood-market-demo)
+
+用方向掣或者 WASD 行路，拖曳轉鏡頭。撳黃色掣或者 E 去揀魚、磅重、包裝同交貨。完成三張客單就可以收檔。
+
+Use the arrow controls or WASD to move and drag to look around. Tap the yellow button or press E to choose fish, weigh it, pack it and deliver it. Finish three orders to close the shop.
+
+## 版本紀錄 · Version history
+
+| 版本 | 主要改動 | 預覽 |
+| --- | --- | --- |
+| [v01](seafood-market-v01/) | 魚檔場景 · First shop layout | [入口](seafood-market-v01/02-Entrance.jpg) |
+| [v02](seafood-market-v02/) | 方磚同去水位 · Square tiles and drains | [地磚](seafood-market-v02/07-Floor.jpg) |
+| [v03](seafood-market-v03/) | 手推車 · Trolley | [手推車](seafood-market-v03/08-Trolley.jpg) |
+| [v04](seafood-market-v04/) | 十款魚貨 · Ten seafood products | [魚貨](seafood-market-v04/10-Stock.jpg) |
+| [v05](seafood-market-v05/) | 短冰檯同綠色分隔板 · Ice display and dividers | [冰檯](seafood-market-v05/11-Display.jpg) |
+| [v06](seafood-market-v06/) | 員工角色同走路動畫 · Animated worker | [角色](seafood-market-v06/Worker-front.png) |
+| [v07](seafood-market-v07/) | 低頭神情同 Blender 初稿 · Expression and Blender scene | [近鏡](seafood-market-v07/Portrait.jpg) |
+| [v08](seafood-market-v08/) | 面部雕塑同金屬眼鏡 · Face sculpt and glasses | [正面](seafood-market-v08/Portrait.jpg) · [側面](seafood-market-v08/Profile.jpg) |
+| [v09](seafood-market-v09/) | 三張客單、磅重同交貨 · Three-order game | [離線版](seafood-market-v09/Seafood-Explore.html) |
+| [v10](seafood-market-v10/) | iPhone Safari 同 GitHub Pages · Mobile browser build | [試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/) |
+
+## 開啟舊版本 · Opening a snapshot
+
+v01 至 v09 可以下載各版本嘅 `Seafood-Explore.html`，再用支援 WebGL 2 嘅瀏覽器開啟。v10 用網頁伺服器開啟，或者直接用上面試玩連結。每版保留當時嘅模型、預覽同程式。原始相片另存，部分 Blender 建模程式重建時需要自行提供相片。
+
+Download a version's `Seafood-Explore.html` for offline use in a WebGL 2 browser (v01–v09). For v10, use the live link or serve the version directory over HTTP. The Blender projects include packed textures. Original photographs are separate from this archive. To rerun photo-based construction scripts, supply the source images in the indicated local folders.
+
+The archive uses [Three.js](https://threejs.org/) under its [MIT licence](lantern-lane-visual-v03/vendor/THREE-LICENSE.txt).
