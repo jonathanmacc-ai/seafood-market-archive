@@ -29,6 +29,7 @@ Move with the joystick or WASD. Walk into the trolley to push it. Release to sto
 | [v17](seafood-market-v17/) | 搖桿跟畫面方向、改善近櫃顯示，另有 UE 5.9 Mac 試玩專案 | [Safari 試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/?v=17&build=2314bb1&play=1) · [Unreal 專案](seafood-market-v17/FishMarket-UE5.zip) · [UE 賣場](seafood-market-v17/Unreal-Market.png) · [UE 工作區](seafood-market-v17/Unreal-Prep.png) |
 | [v18](seafood-market-v18/) | 保留自然遮擋、短冰櫃下方 11 條魚游水 | [Safari 試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/?v=18&build=6dfb74f) · [魚缸](seafood-market-v18/Tank.png) · [Unreal 專案](seafood-market-v18/FishMarket-UE5.zip) |
 | [v19](seafood-market-v19/) | 推車、放手停車，導航跟住車位更新 | [Safari 試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/?v=19&build=7a82ed6) · [推車](seafood-market-v19/Push.png) · [Unreal 試玩畫面](seafood-market-v19/Unreal-Push.png) · [Unreal 專案](seafood-market-v19/FishMarket-UE5.zip) |
+| [v20](seafood-market-v20/) | 魚檯旁木紋長磚順通道錯縫鋪排 | [Safari 試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/?v=20&build=5e4b15a) · [地面近鏡](seafood-market-v20/Floor.png) · [Unreal 畫面](seafood-market-v20/Unreal-Floor.png) · [Unreal 專案](seafood-market-v20/FishMarket-UE5.zip) |
 
 ## 開啟舊版本 · Opening a snapshot
 
