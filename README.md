@@ -25,6 +25,7 @@ Move with the joystick or WASD. The camera follows the character while walking a
 | [v13](seafood-market-v13/) | 拖動畫面後自動回正 · Automatic camera recentering after a drag | [試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/?v=13) |
 | [v14](seafood-market-v14/) | 停步鎖定鏡頭、雙層魚缸同地面水漬 · Stable camera, two-tier tanks and wet tiles | [魚缸](seafood-market-v14/Tank.jpg) · [工作區](seafood-market-v14/Aisle.jpg) · [劏魚枱](seafood-market-v14/Worktop.jpg) |
 | [v15](seafood-market-v15/) | 水泵、流水、電流同冷氣聲，行近魚缸水聲會加大 · Winter ambience and tank sounds | [試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/?v=15) |
+| [v16](seafood-market-v16/) | 打通長冰櫃後通道、重排入口白桶、固定第三身鏡頭距離 · Walkable service aisle, entrance pails and stable follow camera | [通道](seafood-market-v16/Aisle.png) · [製冰機](seafood-market-v16/IceMaker.png) · [返出賣場](seafood-market-v16/Return.png) |
 
 ## 開啟舊版本 · Opening a snapshot
 
