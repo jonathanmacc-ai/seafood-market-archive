@@ -4,9 +4,9 @@
 
 用左下角搖桿或者 WASD 行路。拖動畫面或者郁滑鼠轉鏡頭，按住 Option 或 Alt 滾動縮放。靠近手推車扶手，撳 E 或「握住扶手」推車，轉動前轆時要預留轉彎空間。撳黃色掣或 E 去揀魚、磅重、包裝同交貨。
 
-撳「手機」或者 P。輸入 002 切換到紅衫米色帽角色，001 轉返原角色。網頁版撳「錄低第三身畫面」，停止後可預覽同下載。影片留喺本機，重新整理之前記得下載。
+撳「手機」或者 P。輸入 `Chen` 切換到紅衫米色帽角色，001 轉返原角色。網頁版撳「錄低第三身畫面」，停止後可預覽同下載。影片留喺本機，重新整理之前記得下載。
 
-Move with the joystick or WASD. Drag on touchscreens or move the mouse to look around. Hold Option or Alt while scrolling to zoom. Press E at the trolley handle to grip or release it. Use the yellow button or E to select, weigh, pack and deliver seafood. Press P to switch characters or record your third-person view. Use 002 for the red jacket and 001 for the original character.
+Move with the joystick or WASD. Drag on touchscreens or move the mouse to look around. Hold Option or Alt while scrolling to zoom. Press E at the trolley handle to grip or release it. Use the yellow button or E to select, weigh, pack and deliver seafood. Press P to switch characters or record your third-person view. Use `Chen` for the red jacket and 001 for the original character.
 
 ## 版本紀錄 · Version history
 
@@ -42,6 +42,7 @@ Move with the joystick or WASD. Drag on touchscreens or move the mouse to look a
 | [v28](seafood-market-v28/) | 三角櫃背面收口、入口 L 形櫃同大玻璃 | [Safari 試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/index.html?v=28&build=e5ed35f) · [櫃角背面](seafood-market-v28/Back-Seam.png) · [入口](seafood-market-v28/Entrance.png) · [Unreal 專案](seafood-market-v28/FishMarket-UE5.zip) |
 | [v29](seafood-market-v29/) | E 掣或手機握住扶手、前轆轉軚、起步阻力同倒拉 | [網頁試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/index.html?v=29&build=7c0eb80) · [推車](seafood-market-v29/Grip.png) · [手機](seafood-market-v29/Mobile.png) · [Unreal 專案](seafood-market-v29/FishMarket-UE5.zip) |
 | [v30](seafood-market-v30/) | 電子磅側架、雙槽洗盆、魚缸後通道、木紋磚、自由鏡頭、手機錄影同換人 | [試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/index.html?v=30&build=979f67b) · [長檯磅](seafood-market-v30/Scale.png) · [短檯磅](seafood-market-v30/Short-scale.png) · [洗盆](seafood-market-v30/Basin.png) · [紅衫角色](seafood-market-v30/Red.png) · [Unreal 專案](seafood-market-v30/FishMarket-UE5.zip) |
+| [v31](seafood-market-v31/) | 紅衫米色帽角色碼改為 `Chen`，原角色維持 `001` | [試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/index.html?v=31&build=0ec5ed6) · [Chen](seafood-market-v31/Chen.png) · [Unreal 專案](seafood-market-v31/FishMarket-UE5.zip) |
 
 ## 開啟舊版本 · Opening a snapshot
 
