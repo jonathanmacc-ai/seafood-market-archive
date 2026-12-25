@@ -2,9 +2,9 @@
 
 [**即刻試玩 · Play in your browser**](https://jonathanmacc-ai.github.io/seafood-market-demo/) · [最新試玩版原始碼](https://github.com/jonathanmacc-ai/seafood-market-demo)
 
-用左下角搖桿或者 WASD 行路。鏡頭會跟住角色轉向，停步就保持當前角度。拖曳畫面可以睇周圍。撳黃色掣或者 E 去揀魚、磅重、包裝同交貨。完成三張客單就可以收檔。
+用左下角搖桿或者 WASD 行路。手動行路時，搖桿跟畫面方向，鏡頭跟住角色平移。自動導航先會跟住轉彎。拖曳畫面可以睇周圍。撳黃色掣或者 E 去揀魚、磅重、包裝同交貨。完成三張客單就可以收檔。
 
-Move with the joystick or WASD. The camera follows the character while walking and holds its angle when you stop. Drag the view to look around. Tap the yellow button or press E to choose fish, weigh it, pack it and deliver it. Finish three orders to close the shop.
+Move with the joystick or WASD. Manual steering follows the screen axes. Automatic travel turns the camera at corners. Drag the view to look around. Tap the yellow button or press E to choose fish, weigh it, pack it and deliver it. Finish three orders to close the shop.
 
 ## 版本紀錄 · Version history
 
@@ -26,6 +26,7 @@ Move with the joystick or WASD. The camera follows the character while walking a
 | [v14](seafood-market-v14/) | 停步鎖定鏡頭、雙層魚缸同地面水漬 · Stable camera, two-tier tanks and wet tiles | [魚缸](seafood-market-v14/Tank.jpg) · [工作區](seafood-market-v14/Aisle.jpg) · [劏魚枱](seafood-market-v14/Worktop.jpg) |
 | [v15](seafood-market-v15/) | 水泵、流水、電流同冷氣聲，行近魚缸水聲會加大 · Winter ambience and tank sounds | [試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/?v=15) |
 | [v16](seafood-market-v16/) | 打通長冰櫃後通道、重排入口白桶、固定第三身鏡頭距離 · Walkable service aisle, entrance pails and stable follow camera | [通道](seafood-market-v16/Aisle.png) · [製冰機](seafood-market-v16/IceMaker.png) · [返出賣場](seafood-market-v16/Return.png) |
+| [v17](seafood-market-v17/) | 搖桿跟畫面方向、改善近櫃顯示，另有 UE 5.9 Mac 試玩專案 | [Safari 試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/?v=17&build=2314bb1&play=1) · [Unreal 專案](seafood-market-v17/FishMarket-UE5.zip) · [UE 賣場](seafood-market-v17/Unreal-Market.png) · [UE 工作區](seafood-market-v17/Unreal-Prep.png) |
 
 ## 開啟舊版本 · Opening a snapshot
 

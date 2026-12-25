@@ -4,6 +4,7 @@ import re
 import shutil
 import subprocess
 import sys
+import zipfile
 
 ARCHIVE = Path(__file__).resolve().parent
 WORKSPACE = ARCHIVE.parent
@@ -40,6 +41,27 @@ def snapshot(version):
         if output.exists() and output.read_bytes() == entry.read_bytes():
             continue
         copy_file(entry, output)
+    ue = source / "Unreal"
+    if (ue / "FishMarket.uproject").is_file():
+        # Only package the native project inputs. Exclude editor caches,
+        # local settings, imports with absolute paths, logs and binaries.
+        patterns = ["FishMarket.uproject", "TestPlay.command", "README.md",
+                    "Config/Default*.ini", "Source/**/*.cs", "Source/**/*.h",
+                    "Source/**/*.cpp", "Content/Data/*.bin", "Tools/*.cpp",
+                    "Tools/*.mjs", "Tools/*.py", "Raw/T*.jpg", "Raw/T*.png",
+                    "Raw/materials.json", "Raw/*.wav"]
+        with zipfile.ZipFile(target / "FishMarket-UE5.zip", "w",
+                             compression=zipfile.ZIP_DEFLATED) as bundle:
+            for pattern in patterns:
+                for entry in sorted(ue.glob(pattern)):
+                    if entry.is_file() and not entry.is_symlink():
+                        if entry.suffix == ".ini":
+                            settings = entry.read_text().split("[/Script/AndroidFileServerEditor.")[0]
+                            if re.search(r"(?im)^[^=]*(password|token|secret|apikey)\s*=", settings):
+                                raise ValueError("Private setting in " + entry.name)
+                            bundle.writestr(str(entry.relative_to(source)), settings)
+                        else:
+                            bundle.write(entry, entry.relative_to(source))
     git("add", "--", target.name)
     if subprocess.run(["git", "diff", "--cached", "--quiet", "--", target.name], cwd=ARCHIVE).returncode:
         git("commit", "-m", "Archive Seafood Market " + version, "--", target.name)
