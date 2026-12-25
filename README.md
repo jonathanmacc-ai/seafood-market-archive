@@ -2,9 +2,9 @@
 
 [**即刻試玩 · Play in your browser**](https://jonathanmacc-ai.github.io/seafood-market-demo/) · [最新試玩版原始碼](https://github.com/jonathanmacc-ai/seafood-market-demo)
 
-用左下角搖桿或者 WASD 行路。鏡頭會自動跟住角色轉向，亦可以拖曳畫面睇周圍。撳黃色掣或者 E 去揀魚、磅重、包裝同交貨。完成三張客單就可以收檔。
+用左下角搖桿或者 WASD 行路。鏡頭會跟住角色轉向，停步就保持當前角度。拖曳畫面可以睇周圍。撳黃色掣或者 E 去揀魚、磅重、包裝同交貨。完成三張客單就可以收檔。
 
-Move with the joystick or WASD. The camera follows your character automatically. Drag the view to look around. Tap the yellow button or press E to choose fish, weigh it, pack it and deliver it. Finish three orders to close the shop.
+Move with the joystick or WASD. The camera follows the character while walking and holds its angle when you stop. Drag the view to look around. Tap the yellow button or press E to choose fish, weigh it, pack it and deliver it. Finish three orders to close the shop.
 
 ## 版本紀錄 · Version history
 
@@ -23,6 +23,7 @@ Move with the joystick or WASD. The camera follows your character automatically.
 | [v11](seafood-market-v11/) | 工作通道、入口凍櫃 · Prep aisle and entrance freezers | [入口](seafood-market-v11/Entrance.jpg) · [通道](seafood-market-v11/Passage.jpg) · [工作區](seafood-market-v11/Prep.jpg) |
 | [v12](seafood-market-v12/) | 搖桿同自動第三身鏡頭 · Joystick and automatic third-person camera | [試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/?v=12) |
 | [v13](seafood-market-v13/) | 拖動畫面後自動回正 · Automatic camera recentering after a drag | [試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/?v=13) |
+| [v14](seafood-market-v14/) | 停步鎖定鏡頭、雙層魚缸同地面水漬 · Stable camera, two-tier tanks and wet tiles | [魚缸](seafood-market-v14/Tank.jpg) · [工作區](seafood-market-v14/Aisle.jpg) · [劏魚枱](seafood-market-v14/Worktop.jpg) |
 
 ## 開啟舊版本 · Opening a snapshot
 
