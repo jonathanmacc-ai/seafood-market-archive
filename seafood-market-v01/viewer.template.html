@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>魚部｜3D 場景</title>
+<style>
+:root{color-scheme:dark;font-family:"PingFang HK","Noto Sans HK",system-ui,sans-serif;background:#151715;color:#eeeae0}
+*{box-sizing:border-box}
+body{margin:0;min-height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr) auto;height:100dvh;overflow:hidden}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 24px;background:#171a17;z-index:1}
+header{border-bottom:1px solid #343830}
+h1{margin:0;font-size:clamp(15px,2.1vw,22px);font-weight:660;letter-spacing:.055em;white-space:nowrap}
+header h1 small{font-size:.62em;color:#a8a69b;font-weight:450;margin-left:.62em;letter-spacing:.04em}
+nav{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+#inspect{border-color:#6f6651;color:#f1e1b7}
+body[data-inspecting] header h1{display:none}
+body[data-inspecting] header{padding-block:8px}
+body[data-inspecting] nav{width:100%;justify-content:center}
+.view-controls{position:absolute;bottom:12px;left:12px;display:flex;flex-wrap:wrap;gap:5px;max-width:calc(100% - 164px)}
+.view-controls button{padding:5px 9px;background:#1b201be6;min-height:31px}
+.view-controls button[aria-pressed=true]{background:#56503b}
+button{font:inherit;color:#d2d0c6;background:#242923;border:1px solid #3e443b;border-radius:5px;padding:7px 11px;cursor:pointer;touch-action:none}
+button:hover,button[aria-pressed=true]{color:#fff1d2;border-color:#898066;background:#36382a}
+button:focus-visible{outline:2px solid #e9d196;outline-offset:2px}
+main{min-height:0;position:relative;isolation:isolate;overflow:hidden}
+canvas{display:block;touch-action:none;cursor:grab;width:100%;height:100%}
+canvas:active{cursor:grabbing}
+#status{position:absolute;inset:0;display:grid;place-items:center;color:#e4dfd1;background:#151715;font-size:14px;letter-spacing:.08em;pointer-events:none}
+#status[hidden]{display:none}
+footer{font-size:12px;color:#a8a69b;letter-spacing:.04em;border-top:1px solid #343830}
+#place{color:#e5dfce}
+.touch{display:none;position:absolute;bottom:12px;right:12px;grid-template-columns:repeat(3,42px);gap:5px}
+.touch button{height:39px;padding:0;background:#1b201bd9}
+.touch button:first-child{grid-column:2}
+.touch button:nth-child(2){grid-column:1}
+@media (pointer:coarse){.touch{display:grid}.desktop{display:none}}
+@media (pointer:fine){.mobile{display:none}}
+@media(max-width:640px){header{padding:10px 12px;align-items:flex-start;flex-direction:column}footer{padding:9px 12px}button{padding:6px 9px;font-size:12px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>魚部 <small>3D 場景</small></h1>
+  <nav aria-label="切換視角">
+    <button data-view="front">入口</button>
+    <button data-view="counter">活魚缸</button>
+    <button data-view="back">冰檯後面</button>
+    <button data-view="prep">劏魚枱</button>
+    <button data-view="lobster">龍蝦缸</button>
+    <button data-view="rear">望出去</button>
+    <button data-view="plan">俯視</button>
+    <button id="inspect" aria-pressed="false">全螢幕檢視</button>
+  </nav>
+</header>
+<main>
+  <div id="status" role="status">載入三維場景中</div>
+  <div class="view-controls" role="group" aria-label="仔細檢視">
+    <button data-zoom="-5" aria-label="拉近">＋</button>
+    <button data-zoom="5" aria-label="拉遠">−</button>
+    <button data-key="q" aria-label="降低視點">降低</button>
+    <button data-key="e" aria-label="升高視點">升高</button>
+    <button id="slow" aria-pressed="false">慢行</button>
+  </div>
+  <div class="touch" aria-label="移動">
+    <button data-key="w" aria-label="向前">↑</button>
+    <button data-key="a" aria-label="向左">←</button>
+    <button data-key="s" aria-label="向後">↓</button>
+    <button data-key="d" aria-label="向右">→</button>
+  </div>
+</main>
+<footer>
+  <span id="place">魚部入口</span>
+  <span class="desktop">拖曳轉頭 · WASD 行走 · Shift 慢行 · Q/E 高度 · 滾輪拉近</span>
+  <span class="mobile">拖曳轉頭 · 方向掣移動</span>
+</footer>
+<script type="application/octet-stream" id="scene-data">__GLB__</script>
+<script type="module">__VIEWER__</script>
+</body>
+</html>
