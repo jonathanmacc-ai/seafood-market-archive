@@ -22,6 +22,7 @@ Move with the joystick or WASD. The camera follows your character automatically.
 | [v10](seafood-market-v10/) | iPhone Safari 同 GitHub Pages · Mobile browser build | [試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/) |
 | [v11](seafood-market-v11/) | 工作通道、入口凍櫃 · Prep aisle and entrance freezers | [入口](seafood-market-v11/Entrance.jpg) · [通道](seafood-market-v11/Passage.jpg) · [工作區](seafood-market-v11/Prep.jpg) |
 | [v12](seafood-market-v12/) | 搖桿同自動第三身鏡頭 · Joystick and automatic third-person camera | [試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/?v=12) |
+| [v13](seafood-market-v13/) | 拖動畫面後自動回正 · Automatic camera recentering after a drag | [試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/?v=13) |
 
 ## 開啟舊版本 · Opening a snapshot
 
