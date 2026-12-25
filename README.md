@@ -33,6 +33,7 @@ Move with the joystick or WASD. Walk into the trolley to push it. Release to sto
 | [v21](seafood-market-v21/) | 修復實物掃描手推車、車架同車轆，預留通道 | [Safari 試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/?v=21&build=3f10117) · [手推車](seafood-market-v21/Restored.png) · [Unreal 畫面](seafood-market-v21/Unreal-Push.png) · [Unreal 專案](seafood-market-v21/FishMarket-UE5.zip) |
 | [v22](seafood-market-v22/) | 長短冰櫃內角加等邊三角冰盤，三文魚頭分三行陳列 | [Safari 試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/index.html?v=22&build=cd8faef) · [三角冰盤近鏡](seafood-market-v22/Corner.png) · [Unreal 專案](seafood-market-v22/FishMarket-UE5.zip) |
 | [v23](seafood-market-v23/) | 可推動嘅雙層空手推車，參照實物金屬色澤 | [Safari 試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/?v=23&build=50b414a) · [空車近鏡](seafood-market-v23/Empty-Trolley.png) · [Unreal 專案](seafood-market-v23/FishMarket-UE5.zip) |
+| [v24](seafood-market-v24/) | 空手推車嘅乾水漬、積垢同手柄磨痕 | [Safari 試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/?v=24&build=29e4d70) · [手推車近鏡](seafood-market-v24/Empty-Trolley.png) · [Unreal 專案](seafood-market-v24/FishMarket-UE5.zip) |
 
 ## 開啟舊版本 · Opening a snapshot
 
