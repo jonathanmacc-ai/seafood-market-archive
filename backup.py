@@ -7,7 +7,7 @@ import sys
 
 ARCHIVE = Path(__file__).resolve().parent
 WORKSPACE = ARCHIVE.parent
-EXTENSIONS = {".blend", ".glb", ".html", ".js", ".mjs", ".py", ".png", ".jpg", ".txt", ".css"}
+EXTENSIONS = {".blend", ".glb", ".html", ".js", ".mjs", ".py", ".png", ".jpg", ".txt", ".css", ".wav"}
 
 
 def git(*args):
