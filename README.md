@@ -27,6 +27,7 @@ Move with the joystick or WASD. Manual steering follows the screen axes. Automat
 | [v15](seafood-market-v15/) | 水泵、流水、電流同冷氣聲，行近魚缸水聲會加大 · Winter ambience and tank sounds | [試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/?v=15) |
 | [v16](seafood-market-v16/) | 打通長冰櫃後通道、重排入口白桶、固定第三身鏡頭距離 · Walkable service aisle, entrance pails and stable follow camera | [通道](seafood-market-v16/Aisle.png) · [製冰機](seafood-market-v16/IceMaker.png) · [返出賣場](seafood-market-v16/Return.png) |
 | [v17](seafood-market-v17/) | 搖桿跟畫面方向、改善近櫃顯示，另有 UE 5.9 Mac 試玩專案 | [Safari 試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/?v=17&build=2314bb1&play=1) · [Unreal 專案](seafood-market-v17/FishMarket-UE5.zip) · [UE 賣場](seafood-market-v17/Unreal-Market.png) · [UE 工作區](seafood-market-v17/Unreal-Prep.png) |
+| [v18](seafood-market-v18/) | 保留自然遮擋、短冰櫃下方 11 條魚游水 | [Safari 試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/?v=18&build=6dfb74f) · [魚缸](seafood-market-v18/Tank.png) · [Unreal 專案](seafood-market-v18/FishMarket-UE5.zip) |
 
 ## 開啟舊版本 · Opening a snapshot
 
