@@ -20,11 +20,12 @@ Use the arrow controls or WASD to move and drag to look around. Tap the yellow b
 | [v08](seafood-market-v08/) | 面部雕塑同金屬眼鏡 · Face sculpt and glasses | [正面](seafood-market-v08/Portrait.jpg) · [側面](seafood-market-v08/Profile.jpg) |
 | [v09](seafood-market-v09/) | 三張客單、磅重同交貨 · Three-order game | [離線版](seafood-market-v09/Seafood-Explore.html) |
 | [v10](seafood-market-v10/) | iPhone Safari 同 GitHub Pages · Mobile browser build | [試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/) |
+| [v11](seafood-market-v11/) | 工作通道、入口凍櫃 · Prep aisle and entrance freezers | [入口](seafood-market-v11/Entrance.jpg) · [通道](seafood-market-v11/Passage.jpg) · [工作區](seafood-market-v11/Prep.jpg) |
 
 ## 開啟舊版本 · Opening a snapshot
 
-v01 至 v09 可以下載各版本嘅 `Seafood-Explore.html`，再用支援 WebGL 2 嘅瀏覽器開啟。v10 用網頁伺服器開啟，或者直接用上面試玩連結。每版保留當時嘅模型、預覽同程式。原始相片另存，部分 Blender 建模程式重建時需要自行提供相片。
+v01 至 v09 可以下載各版本嘅 `Seafood-Explore.html`，再用支援 WebGL 2 嘅瀏覽器開啟。v10 起用網頁伺服器開啟，或者直接用上面試玩連結玩最新版。每版保留當時嘅模型、預覽同程式。原始相片另存，部分 Blender 建模程式重建時需要自行提供相片。
 
-Download a version's `Seafood-Explore.html` for offline use in a WebGL 2 browser (v01–v09). For v10, use the live link or serve the version directory over HTTP. The Blender projects include packed textures. Original photographs are separate from this archive. To rerun photo-based construction scripts, supply the source images in the indicated local folders.
+Download a version's `Seafood-Explore.html` for offline use in a WebGL 2 browser (v01–v09). From v10 onward, serve the version directory over HTTP or use the live link for the latest release. The Blender projects include packed textures. Original photographs are separate from this archive. To rerun photo-based construction scripts, supply the source images in the indicated local folders.
 
 The archive uses [Three.js](https://threejs.org/) under its [MIT licence](lantern-lane-visual-v03/vendor/THREE-LICENSE.txt).
