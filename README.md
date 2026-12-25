@@ -38,6 +38,7 @@ Move with the joystick or WASD. Walk into the trolley to push it. Release to sto
 | [v26](seafood-market-v26/) | 電腦滑鼠轉鏡頭、Option 滾輪縮放，手機保留搖桿 | [Safari 試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/index.html?v=26&build=542bebc) · [手機畫面](seafood-market-v26/Mobile.png) · [Unreal 專案](seafood-market-v26/FishMarket-UE5.zip) |
 | [v27](seafood-market-v27/) | 三文魚頭冰盤反轉、入口櫃移位、磨砂地磚同右手動作 | [Safari 試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/index.html?v=27&build=cfad6ac) · [三文魚頭角位](seafood-market-v27/Salmon-Corner.png) · [Unreal 專案](seafood-market-v27/FishMarket-UE5.zip) |
 | [v28](seafood-market-v28/) | 三角櫃背面收口、入口 L 形櫃同大玻璃 | [Safari 試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/index.html?v=28&build=e5ed35f) · [櫃角背面](seafood-market-v28/Back-Seam.png) · [入口](seafood-market-v28/Entrance.png) · [Unreal 專案](seafood-market-v28/FishMarket-UE5.zip) |
+| [v29](seafood-market-v29/) | E 掣或手機握住扶手、前轆轉軚、起步阻力同倒拉 | [網頁試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/index.html?v=29&build=7c0eb80) · [推車](seafood-market-v29/Grip.png) · [手機](seafood-market-v29/Mobile.png) · [Unreal 專案](seafood-market-v29/FishMarket-UE5.zip) |
 
 ## 開啟舊版本 · Opening a snapshot
 
