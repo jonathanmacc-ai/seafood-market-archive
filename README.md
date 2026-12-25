@@ -35,6 +35,7 @@ Move with the joystick or WASD. Walk into the trolley to push it. Release to sto
 | [v23](seafood-market-v23/) | 可推動嘅雙層空手推車，參照實物金屬色澤 | [Safari 試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/?v=23&build=50b414a) · [空車近鏡](seafood-market-v23/Empty-Trolley.png) · [Unreal 專案](seafood-market-v23/FishMarket-UE5.zip) |
 | [v24](seafood-market-v24/) | 空手推車嘅乾水漬、積垢同手柄磨痕 | [Safari 試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/?v=24&build=29e4d70) · [手推車近鏡](seafood-market-v24/Empty-Trolley.png) · [Unreal 專案](seafood-market-v24/FishMarket-UE5.zip) |
 | [v25](seafood-market-v25/) | 雙手握住橫桿推車，放開搖桿時鬆手 | [Safari 試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/?v=25&build=bddd505) · [手推車近鏡](seafood-market-v25/Handle.png) · [Unreal 專案](seafood-market-v25/FishMarket-UE5.zip) |
+| [v26](seafood-market-v26/) | 電腦滑鼠轉鏡頭、Option 滾輪縮放，手機保留搖桿 | [Safari 試玩](https://jonathanmacc-ai.github.io/seafood-market-demo/index.html?v=26&build=542bebc) · [手機畫面](seafood-market-v26/Mobile.png) · [Unreal 專案](seafood-market-v26/FishMarket-UE5.zip) |
 
 ## 開啟舊版本 · Opening a snapshot
 
